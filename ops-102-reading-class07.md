@@ -1,0 +1,1 @@
+SSH is a portal on computers that way we can "talk" to them there are several 
