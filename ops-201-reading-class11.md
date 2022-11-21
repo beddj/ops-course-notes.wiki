@@ -1,0 +1,5 @@
+A failed hard drive especially the older platter drives are bound to fail eventually, especially the longer its used.  I use crystalmark to get a status of my drives periodically and one laptop drive that i repurposed to use in my home PC showed bad blocks on the drive, i googled it and although it was still functional was the beginning of it starting to fail, I immediately moved all data from it and removed it from  the system.  But its a good program to keep up with HDD health.  I've also used DBAN before its a great tool to zero  out a drive.  We touched on it in class but when a computer "deletes" a file it basically just moves a memory pointer telling the computer it can rewrite, but its technically still on the drive and can be recovered for some time.  Also during a "quick format" just the first and last sectors are zeroed out so the system sees it as  a blank drive when in fact everything in  between  is still  there. DBAN solves this, thats why it takes so long, it goes through the entire disk and zeros it out.
+
+
+#Things I Want to Know More
+I tried using DBAN recently on a modern computer and I couldn't get it to work, I need to investigate that
