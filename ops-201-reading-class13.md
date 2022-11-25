@@ -1,0 +1,4 @@
+Virtualization is important because its an efficient way to get tasks done and to experiment with different types of systems.  Virtualization seems like a cheaper way to get things done as well, instead of forking the cash to buy all this hardware you can do the same thing by virtualization, its also very convenient because you dont need the space for all this hardware needed since its all remote.  Also its versatile since the Virtualization  can be any system and OS you want, not to mention you have all of the processing power you need provided by the company again way more than you might be able to afford or store locally. 
+
+##Thinga I want to Know more
+I've heard AWS being used a llot but I have yet to use it so I'm excited to actually play around with some of the tools  
